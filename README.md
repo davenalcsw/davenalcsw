@@ -3,7 +3,7 @@
 <div align="center">
 <!--  You can customize the typing text in the "lines=" section of the URL below -->
 <!--  For an ampersand (&), use &amp; (e.g., Analytics+%26+Optimization) -->
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2E9EF7&center=true&vCenter=true&width=435&lines=Data+and+Empathy;Applied+Researcher;Trauma+Therapist;Systems+Level+Thinker;Evidence+-->+Actionable+Insights" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=dd40c7&center=true&vCenter=true&width=435&lines=Applied+Researcher;Trauma+Therapist;Whole-System+Thinker;Data+and+Empathy;Evidence+-->+Actionable+Insights" alt="Typing SVG" />
 </div>
 
 <img width="200px" height="200px" alt="Black woman working at computer" src="https://github.com/user-attachments/assets/57bf299e-3d67-4498-beae-7880697a1046" align="right" />
@@ -14,14 +14,11 @@ I'm a Health Researcher/Research Data Analyst + Clinician who is passionate abou
 - 📊 My research focuses on the social determinants-mind-body connection and on generating evidence to support impactful investments in solutions that improve health outcomes without increasing costs.
 
 
-<!-- 🌐 Replace "your-username" with your actual GitHub username -->
-
-
 ## 🔭 What I'm Currently Working On 
 
 - Identifying high-risk groups characterized by social risk exposure
 - Assessing links between different measures of neighborhood quality and brain activity
-- Exploring population-level data using SQL and Python
+- Learning SQL and Python by exploring population-level and synthetic healthcare data
 
 
   
@@ -78,16 +75,16 @@ When I'm not working with data, I enjoy traveling.
 ## 📩Interested in collaborating or just want to chat about data, research, and health? 
 <!-- 🔗 Update these links with your own social media and contact information -->
 
-I welcome opportunities where I can use my skills to help organizations:
+I welcome opportunities to help organizations:
 
 * Identify high risk groups and measure disparities across communities
 * Evaluate whether a program, policy, or product improved outcomes and reduce costs
 * Enhance service delivery
 
-If any of these apply, let's chat! ⬇️
+If any of these apply, let's chat!
 
 <p align="center">
-<a href="https://linkedin.com/in/davenamgbeokwere"><img src="https://img.shields.io/badge/LinkedIn-Message Me-blue?style=for-the-badge&logo=linkedin"></a>
+<a href="https://linkedin.com/in/davenamgbeokwere"><img src="https://img.shields.io/badge/Message Me!-LinkedIn-blue?style=for-the-badge&logo=linkedin"></a>
 
 <!--
 <a href="https://davenalcsw.com/"><img src="https://img.shields.io/badge/Website-Visit-purple?style=for-the-badge&logo=website"></a>
