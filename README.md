@@ -3,7 +3,7 @@
 <div align="center">
 <!--  You can customize the typing text in the "lines=" section of the URL below -->
 <!--  For an ampersand (&), use &amp; (e.g., Analytics+%26+Optimization) -->
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=dd40c7&center=true&vCenter=true&width=435&lines=Applied+Researcher;Trauma+Therapist;Whole-System+Thinker;Data+and+Empathy;Evidence+-->+Actionable+Insights" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=dd40c7&center=true&vCenter=true&width=435&lines=Applied+Researcher;Trauma+Therapist;Systems+Change;Social+Impact;Data+and+Empathy;Evidence+-->+Action" alt="Typing SVG" />
 </div>
 
 <img width="200px" height="200px" alt="Black woman working at computer" src="https://github.com/user-attachments/assets/57bf299e-3d67-4498-beae-7880697a1046" align="right" />
